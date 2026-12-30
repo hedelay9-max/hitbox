@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "hvhbox.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["EntityMixin", "PlayerMixin", "MinecraftMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
